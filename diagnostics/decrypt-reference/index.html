@@ -1,0 +1,9 @@
+<script>
+window.VTS_WASM_URL='wasm_video_decode.wasm';
+window.MAX_HEAP_SIZE=33554432;
+window.ready=false;
+var Module={onRuntimeInitialized:()=>{window.ready=true;}};
+var bytes;
+function wasm_isaac_generate(ptr,size){bytes=Array.from(new Uint8Array(Module.HEAPU8.buffer,ptr,size)).reverse();}
+function generate(key){const d=new Module.WxIsaac64(key);d.generate(131072);d.delete();return bytes;}
+</script><script src="wasm_video_decode.js"></script>

@@ -1,0 +1,10 @@
+{
+  "pid": 25296,
+  "base": "http://127.0.0.1:7868",
+  "platform_count": 6,
+  "capture_initially_stopped": true,
+  "capture_requires_consent": true,
+  "sha256": "b3e66d67cf9924e05ad06d0c03626f19877938a1f87d2791b61b2e487d1a2ba4",
+  "size": 159949326,
+  "real_wechat_video_verified": true
+}

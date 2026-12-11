@@ -1,0 +1,44 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# ---- 本机运行时/产物 ----
+artifacts/
+downloads/
+*.log
+*.tmp
+diagnostics/*.txt
+
+# ---- 构建工具链（JDK/Gradle 等，本机自举用，不进版本库）----
+.toolchain/
+
+# ---- 打包产物（走 Release 附件，不进版本库）----
+dist/
+build/
+*.spec.bak
+
+# ---- Android ----
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/*.iml
+# 由 android/sync_python.ps1 生成，源文件在仓库根
+android/app/src/main/python/
+
+# ---- 编辑器/系统 ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IExpress ��ʱ cab
+~.CAB*
+

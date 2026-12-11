@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">万象素材台</string>
+    <string name="starting">正在启动本地解析内核…</string>
+    <string name="exported">已导出到「下载/MaterialStudio」</string>
+</resources>

@@ -1,0 +1,24 @@
+{
+  "job": {
+    "action": "search",
+    "cancel_requested": false,
+    "candidates": [],
+    "created_at": 1793272957.0448737,
+    "error": null,
+    "id": "cb71c6d7deef4a70837a8dd3afe829d5",
+    "message": "任务已加入队列",
+    "output_dir": "F:\\Code2\\douyin-downloader\\downloads\\collection-mvp",
+    "plan": {
+      "input_type": "search",
+      "limit": 3,
+      "links": [],
+      "platform": "douyin",
+      "provider": "ego",
+      "query": "露营",
+      "warnings": []
+    },
+    "selected_ids": [],
+    "status": "queued",
+    "updated_at": 1793272957.044913
+  }
+}

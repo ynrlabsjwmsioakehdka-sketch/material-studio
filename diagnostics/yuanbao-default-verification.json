@@ -1,0 +1,29 @@
+{
+  "asset_count": 1,
+  "assets": [
+    {
+      "definition": null,
+      "duration": null,
+      "filename": "video.mp4",
+      "height": null,
+      "index": 1,
+      "is_original": false,
+      "preview_url": "https://finder.video.qq.com/251/20304/stodownload?encfilekey=KGDRibp2wkicLNT2wDlHaT07yh6iahle5EEhPD5mHjc0yHaEfB0CH75Om4dKVtkrPMUrOYRwQebHdsfW9NXVCfv3g&token=Cvvj5Ix3eewIL2QHboXicE0Xfq1dw06ulq609FhxdjEKdgNm5lrNQTO66icCCcnJ3mdXM4lo9BcwiaFicF27K3NnqJIxHQrspouW9kccZJYlUfiaghlQurI3V6Z9cL40iaX82FfhiaNzkR344rIVwEuvHHNiaicYBd8KDYDKIwbdLgzmEjWZlPrvPuictY7Hiaic1F4hobXmmQqcFdksWPpLpKoI2dvyfm7y7iaVhR0uN7ONAUJmlr4g&hy=SH&idx=1&m=&scene=2&uzid=1&wxampicformat=503&picformat=200",
+      "source": null,
+      "type": "video",
+      "width": null
+    }
+  ],
+  "author": "小宁Ultra",
+  "content_type": "video",
+  "cover": "https://finder.video.qq.com/251/20304/stodownload?encfilekey=KGDRibp2wkicLNT2wDlHaT07yh6iahle5EEhPD5mHjc0yHaEfB0CH75Om4dKVtkrPMUrOYRwQebHdsfW9NXVCfv3g&token=Cvvj5Ix3eewIL2QHboXicE0Xfq1dw06ulq609FhxdjEKdgNm5lrNQTO66icCCcnJ3mdXM4lo9BcwiaFicF27K3NnqJIxHQrspouW9kccZJYlUfiaghlQurI3V6Z9cL40iaX82FfhiaNzkR344rIVwEuvHHNiaicYBd8KDYDKIwbdLgzmEjWZlPrvPuictY7Hiaic1F4hobXmmQqcFdksWPpLpKoI2dvyfm7y7iaVhR0uN7ONAUJmlr4g&hy=SH&idx=1&m=&scene=2&uzid=1&wxampicformat=503&picformat=200",
+  "final_url": null,
+  "parse_id": "41aa305b084247b6a44622fdceab5c70",
+  "platform": "channels",
+  "quality": null,
+  "source_url": "https://weixin.qq.com/sph/AlNzPy6Ecp",
+  "success": true,
+  "title": "总裁，在上海20平的“姐”景房别墅您喜欢吗？#小宁",
+  "warnings": [],
+  "work_id": "export/UzFfBgAAxJ2uOFcqWWX4k8zT4DCgIoW-ZwQsNXf1Q-EpR0kOhQSB-8ouBQ"
+}

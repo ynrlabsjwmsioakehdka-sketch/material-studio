@@ -1,0 +1,232 @@
+{
+  "pid": 22632,
+  "base": "http://127.0.0.1:7868",
+  "platforms": {
+    "platforms": [
+      {
+        "accent": "#ff2c55",
+        "description": "视频与图文作品本地下载，优先保存官方 CDN 原始素材。",
+        "download_label": "下载全部素材",
+        "id": "douyin",
+        "name": "抖音",
+        "options": [
+          {
+            "default": true,
+            "id": "remove_watermark",
+            "label": "原图不可用时启用本地去水印兜底",
+            "type": "toggle"
+          }
+        ],
+        "placeholder": "粘贴抖音分享文案或链接，例如：https://v.douyin.com/...",
+        "short_name": "抖音",
+        "supports_batch": false
+      },
+      {
+        "accent": "#00aeec",
+        "description": "解析公开视频并自动合并音视频；高画质受限时可读取 Edge/Chrome 登录状态。",
+        "download_label": "下载视频",
+        "id": "bilibili",
+        "name": "哔哩哔哩",
+        "options": [
+          {
+            "choices": [
+              {
+                "label": "最高可用",
+                "value": "best"
+              },
+              {
+                "label": "1080P",
+                "value": "1080"
+              },
+              {
+                "label": "720P",
+                "value": "720"
+              },
+              {
+                "label": "480P",
+                "value": "480"
+              }
+            ],
+            "default": "best",
+            "id": "quality",
+            "label": "画质上限",
+            "type": "select"
+          },
+          {
+            "choices": [
+              {
+                "label": "不读取浏览器",
+                "value": "none"
+              },
+              {
+                "label": "读取 Edge 登录状态",
+                "value": "edge"
+              },
+              {
+                "label": "读取 Chrome 登录状态",
+                "value": "chrome"
+              }
+            ],
+            "default": "none",
+            "id": "cookie_browser",
+            "label": "登录状态（高画质可能需要）",
+            "type": "select"
+          }
+        ],
+        "placeholder": "粘贴 B 站视频链接或分享文案，例如：https://www.bilibili.com/video/BV...",
+        "short_name": "B站",
+        "supports_batch": false
+      },
+      {
+        "accent": "#2f6bff",
+        "description": "提取豆包生成图片与视频的原始高清素材，支持多链接批量下载。",
+        "download_label": "批量下载原始素材",
+        "id": "doubao",
+        "name": "豆包",
+        "options": [],
+        "placeholder": "粘贴一个或多个豆包对话/视频分享链接，每行一个；支持 /thread/ 与 /video-sharing",
+        "short_name": "豆包",
+        "supports_batch": true
+      },
+      {
+        "accent": "#07c160",
+        "description": "直接粘贴公众号文章链接，默认用 Edge 真实页面抽取正文；遇到登录/验证可在弹窗中完成，图片随后保存到本地。",
+        "download_label": "保存 Markdown 文章",
+        "id": "wechat",
+        "name": "微信公众号",
+        "options": [
+          {
+            "choices": [
+              {
+                "label": "浏览器真实页面（推荐）",
+                "value": "browser"
+              },
+              {
+                "label": "直接请求页面（更快）",
+                "value": "http"
+              }
+            ],
+            "default": "browser",
+            "id": "source_mode",
+            "label": "文章抓取方式",
+            "type": "select"
+          }
+        ],
+        "placeholder": "粘贴微信公众号文章链接，例如：https://mp.weixin.qq.com/s/...",
+        "short_name": "公众号",
+        "supports_batch": false
+      },
+      {
+        "accent": "#ff2442",
+        "description": "粘贴小红书视频笔记或 xhslink 分享链接，保存页面提供的最高可用画质。验证时可选择浏览器模式。",
+        "download_label": "开始下载",
+        "id": "xiaohongshu",
+        "name": "小红书",
+        "options": [
+          {
+            "choices": [
+              {
+                "label": "直接解析（推荐）",
+                "value": "http"
+              },
+              {
+                "label": "浏览器登录 / 验证",
+                "value": "browser"
+              }
+            ],
+            "default": "http",
+            "id": "source_mode",
+            "label": "解析方式",
+            "type": "select"
+          }
+        ],
+        "placeholder": "粘贴完整分享文案或小红书视频链接（请保留 xsec_token）",
+        "short_name": "小红书",
+        "supports_batch": false
+      },
+      {
+        "accent": "#ed9c20",
+        "description": "支持视频号分享链接与官方预览链接。公开接口受限时，选择浏览器登录腾讯元宝后解析；如返回加密视频会在本地解密。",
+        "download_label": "开始下载",
+        "id": "channels",
+        "name": "微信视频号",
+        "options": [
+          {
+            "choices": [
+              {
+                "label": "官方接口（无需弹窗）",
+                "value": "http"
+              },
+              {
+                "label": "浏览器登录腾讯元宝后解析",
+                "value": "browser"
+              }
+            ],
+            "default": "http",
+            "id": "source_mode",
+            "label": "解析方式",
+            "type": "select"
+          }
+        ],
+        "placeholder": "粘贴视频号分享链接：https://weixin.qq.com/sph/...",
+        "short_name": "视频号",
+        "supports_batch": false
+      }
+    ],
+    "success": true
+  },
+  "parse": {
+    "asset_count": 1,
+    "assets": [
+      {
+        "definition": null,
+        "duration": null,
+        "filename": "video.mp4",
+        "height": null,
+        "index": 1,
+        "is_original": false,
+        "preview_url": "http://sns-webpic-qc.xhscdn.com/202609071122/8a4cece877699aa6de031a614dfcd21f/spectrum/1040g0k0324fqcuh0gm005nkb73q09eld4ta77n0!nd_dft_wgth_jpg_3",
+        "source": null,
+        "type": "video",
+        "width": null
+      }
+    ],
+    "author": "夜幕行者X",
+    "content_type": "video",
+    "cover": "http://sns-webpic-qc.xhscdn.com/202609071122/8a4cece877699aa6de031a614dfcd21f/spectrum/1040g0k0324fqcuh0gm005nkb73q09eld4ta77n0!nd_dft_wgth_jpg_3",
+    "final_url": "https://www.xiaohongshu.com/discovery/item/6a9396d90000000021031118?source=webshare&xhsshare=pc_web&xsec_token=ABvJ4bWuGTmNrXumVRmxtliXgVbhBMe_d8EDeLF9lH_ds=&xsec_source=pc_share",
+    "parse_id": "cb0ff6472fb3447cb3954a1a295909f9",
+    "platform": "xiaohongshu",
+    "quality": null,
+    "source_url": "https://www.xiaohongshu.com/discovery/item/6a9396d90000000021031118?source=webshare&xhsshare=pc_web&xsec_token=ABvJ4bWuGTmNrXumVRmxtliXgVbhBMe_d8EDeLF9lH_ds=&xsec_source=pc_share",
+    "success": true,
+    "title": "我做了一个很简单但是很酷的效果",
+    "warnings": [],
+    "work_id": "6a9396d90000000021031118"
+  },
+  "download": {
+    "created_at": 1788751380.3945725,
+    "current": "下载完成",
+    "current_index": 1,
+    "downloaded_bytes": 4882656,
+    "error": null,
+    "errors": [],
+    "files": [
+      "F:\\Code2\\douyin-downloader\\downloads\\exe-acceptance\\小红书\\我做了一个很简单但是很酷的效果_1a669026.mp4"
+    ],
+    "open_path": "F:\\Code2\\douyin-downloader\\downloads\\exe-acceptance\\小红书",
+    "output_dir": "F:\\Code2\\douyin-downloader\\downloads\\exe-acceptance",
+    "percent": 100,
+    "platform": "xiaohongshu",
+    "status": "done",
+    "success": true,
+    "task_id": "a2e39b80ca3548c894c2c7f7351b69c1",
+    "total_bytes": 4882656,
+    "total_items": 1,
+    "updated_at": 1788751381.4180913
+  },
+  "channels": {
+    "error": "视频号请求失败，请检查网络后重试",
+    "success": false
+  }
+}

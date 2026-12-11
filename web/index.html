@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="抖音、哔哩哔哩、豆包、微信公众号、小红书与视频号的本地下载工具"
+    />
+    <title>万象素材台</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/desk.css" />
+    <link rel="stylesheet" href="/collection.css" />
+  </head>
+  <body data-platform="douyin" data-view="collect">
+    <div class="app-frame">
+      <aside class="platform-rail" aria-label="平台切换">
+        <div class="rail-brand" aria-label="万象素材台">
+          <svg viewBox="0 0 40 40" role="img" aria-hidden="true">
+            <path d="M6 4h19l9 9v23H15L6 27V4Z" />
+            <path d="M15 12h11v5h-6v4h6v5h-6v6h-5V12Z" />
+          </svg>
+          <span>万象素材台<small>MATERIAL STUDIO</small></span>
+        </div>
+
+        <nav id="platformNav" class="platform-nav">
+          <button class="platform-button active" data-platform-id="douyin" type="button">
+            <span class="platform-icon douyin-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32">
+                <path d="M18.5 5v13.2a5.7 5.7 0 1 1-4.3-5.5v4.5a2 2 0 1 0 .7 1.5V5h3.6Zm0 0c.7 3.1 2.6 5 5.8 5.7v4.1c-2.4-.3-4.3-1.2-5.8-2.6V5Z" />
+              </svg>
+            </span>
+            <span>抖音</span>
+          </button>
+          <button class="platform-button" data-platform-id="bilibili" type="button">
+            <span class="platform-icon bilibili-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32">
+                <path d="m10 5 4 4h4l4-4 2 2-2 2h2.5A3.5 3.5 0 0 1 28 12.5v11a3.5 3.5 0 0 1-3.5 3.5h-17A3.5 3.5 0 0 1 4 23.5v-11A3.5 3.5 0 0 1 7.5 9H10L8 7l2-2Zm-2.5 8v10h17V13h-17Zm3 3h3v4h-3v-4Zm8 0h3v4h-3v-4Z" />
+              </svg>
+            </span>
+            <span>B站</span>
+          </button>
+          <button class="platform-button" data-platform-id="doubao" type="button">
+            <span class="platform-icon doubao-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32">
+                <path d="M16 3C8.9 3 4 7.8 4 14.2c0 4 2 7.4 5.3 9.4L8 29l5.5-2.7c.8.1 1.6.2 2.5.2 7.1 0 12-4.8 12-11.3S23.1 3 16 3Zm-5 10.4c1.3-2.1 3-3.2 5.2-3.2 2.8 0 4.8 1.7 5.7 4.8-2.5-.8-4.8-.6-6.8.4-1.6.8-2.7 2-3.4 3.6-1.4-1.5-1.7-3.4-.7-5.6Z" />
+              </svg>
+            </span>
+            <span>豆包</span>
+          </button>
+          <button class="platform-button" data-platform-id="wechat" type="button">
+            <span class="platform-icon wechat-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32">
+                <path d="M13.2 5C7.6 5 3 8.7 3 13.3c0 2.6 1.5 5 3.9 6.5L6 23.2l3.5-1.7c1.2.3 2.4.5 3.7.5.5 0 1 0 1.5-.1-.5-.9-.7-1.9-.7-3 0-4.4 4.1-8 9.2-8h.4C22.3 7.5 18.2 5 13.2 5Zm-3.6 6.3a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4Zm7.2 0a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4Z" />
+                <path d="M29 18.9c0-3.7-3.7-6.7-8.2-6.7s-8.2 3-8.2 6.7 3.7 6.7 8.2 6.7c1 0 2-.2 3-.5l2.8 1.5-.7-2.9c1.9-1.2 3.1-2.9 3.1-4.8Zm-11-1.5a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm5.7 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z" />
+              </svg>
+            </span>
+            <span>公众号</span>
+          </button>
+        </nav>
+
+        <div class="rail-foot">
+          <span class="local-dot" aria-hidden="true"></span>
+          本地运行
+        </div>
+      </aside>
+
+      <div class="app-content">
+        <nav class="workspace-switch" aria-label="工作模式">
+          <button id="collectionMode" class="active" type="button" aria-pressed="true">采集助手<span>抖音试运行</span></button>
+          <button id="manualMode" type="button" aria-pressed="false">链接下载<span>全部平台</span></button>
+        </nav>
+
+        <main id="collectionWorkspace" class="collection-workspace" aria-labelledby="collectionTitle">
+          <header class="collection-heading">
+            <div><p class="collection-eyebrow">COLLECT / ORGANIZE / KEEP</p><h1 id="collectionTitle">把需求，变成素材。</h1><p>从一句需求或一组链接开始。找到作品，确认内容，再保存到本机。</p></div>
+            <span class="collection-edition"><span aria-hidden="true">●</span> 抖音 · 首个平台</span>
+          </header>
+
+          <ol class="collection-steps" aria-label="采集流程">
+            <li class="active" data-collect-step="input"><span>01</span>描述需求</li>
+            <li data-collect-step="search"><span>02</span>搜索作品</li>
+            <li data-collect-step="choose"><span>03</span>确认素材</li>
+            <li data-collect-step="save"><span>04</span>保存本地</li>
+          </ol>
+
+          <div class="collection-layout">
+            <div class="collection-main">
+              <section class="collection-compose tool-panel" aria-labelledby="collectionInputTitle">
+                <div class="collection-section-heading"><div><p class="panel-kicker">START A COLLECTION</p><h2 id="collectionInputTitle">想找什么？</h2></div><span class="collection-small-note">支持抖音需求与作品链接</span></div>
+                <label class="visually-hidden" for="collectionInput">采集需求或抖音作品链接</label>
+                <textarea id="collectionInput" spellcheck="false" placeholder="例如：找3条抖音露营视频\n也可以粘贴抖音作品链接，一行一条。"></textarea>
+                <div class="collection-examples" aria-label="示例需求"><span>试试</span><button type="button" data-collect-example="找3条抖音露营视频">露营视频</button><button type="button" data-collect-example="找5条抖音咖啡制作视频">咖啡制作</button></div>
+                <div class="collection-compose-actions"><span>Ctrl / ⌘ + Enter 确认条件</span><button id="collectionPlanBtn" class="primary-button" type="button">确认采集条件 <span aria-hidden="true">↗</span></button></div>
+                <p id="collectionMessage" class="collection-message" aria-live="polite"></p>
+              </section>
+
+              <section id="collectionPlan" class="collection-plan tool-panel" hidden aria-labelledby="collectionPlanTitle">
+                <div class="collection-section-heading"><div><p class="panel-kicker">CHECK BEFORE SEARCH</p><h2 id="collectionPlanTitle">确认这次采集</h2></div><span id="collectionPlanType" class="collection-tag">关键词搜索</span></div>
+                <div id="collectionQueryFields" class="collection-plan-fields">
+                  <label class="collection-field collection-query-field">搜索词<input id="collectionQuery" type="text" maxlength="128" autocomplete="off" /></label>
+                  <label class="collection-field">最多作品数<input id="collectionLimit" type="number" min="1" max="20" value="5" /></label>
+                  <label class="collection-field collection-provider-field">搜索来源<select id="collectionProvider"><option value="ego">Ego 已登录浏览器</option><option value="browser">应用浏览器（备用）</option><option value="deepseek" disabled>DeepSeek 公开搜索（未配置）</option></select></label>
+                </div>
+                <div id="collectionLinks" class="collection-link-summary" hidden></div>
+                <p id="collectionProviderHint" class="collection-hint">使用 Ego 中已有的抖音登录状态。搜索在独立任务空间进行，遇到验证可随时接管。</p>
+                <label class="collection-field collection-directory-field">保存目录<input id="collectionOutputDir" type="text" autocomplete="off" placeholder="留空使用默认素材目录" /></label>
+                <ul id="collectionWarnings" class="collection-warnings" hidden></ul>
+                <div class="collection-plan-actions"><p>先获取候选作品，由你选择下载。</p><button id="collectionStartBtn" class="primary-button" type="button">开始搜索 <span aria-hidden="true">→</span></button></div>
+              </section>
+
+              <section id="collectionJob" class="collection-job tool-panel" hidden aria-labelledby="collectionJobTitle">
+                <div class="collection-section-heading"><div><p class="panel-kicker">CURRENT COLLECTION</p><h2 id="collectionJobTitle">采集任务</h2></div><span id="collectionJobStatus" class="collection-tag">等待开始</span></div>
+                <p id="collectionJobMessage" class="collection-job-message" aria-live="polite"></p>
+                <div id="collectionHandoff" class="collection-handoff" hidden><span aria-hidden="true">↗</span><div><strong>需要你在浏览器中完成一步</strong><p>请切换到刚打开的抖音窗口，完成登录或验证码，再回到这里继续。</p><button id="collectionResumeBtn" type="button" class="primary-button">已完成，继续</button></div></div>
+                <div id="collectionJobError" class="collection-job-error" hidden></div>
+                <div class="collection-job-actions"><span id="collectionJobCount"></span><button id="collectionRetryBtn" class="text-button" type="button" hidden>重试任务</button><button id="collectionCancelBtn" class="text-button collection-danger" type="button" hidden>停止任务</button><button id="collectionFolderBtn" class="text-button" type="button" hidden>打开保存目录 ↗</button></div>
+                <div id="collectionSelection" class="collection-selection" hidden><label><input id="collectionSelectAll" type="checkbox" /> 全选可下载作品</label><button id="collectionDownloadBtn" class="primary-button" type="button" disabled>下载选中作品</button></div>
+                <div id="collectionCandidates" class="collection-candidates"></div>
+                <div id="collectionJobEmpty" class="collection-job-empty"><span aria-hidden="true">⌕</span><p>正在准备搜索，结果将在这里显示。</p></div>
+              </section>
+            </div>
+
+            <aside class="collection-sidebar" aria-label="任务历史与采集说明">
+              <section class="collection-history tool-panel"><div class="collection-section-heading"><div><p class="panel-kicker">YOUR COLLECTIONS</p><h2>最近任务</h2></div><button id="collectionRefreshBtn" class="text-button" type="button" aria-label="刷新任务历史">刷新</button></div><p class="collection-history-note">刷新页面后，可以从这里继续查看。</p><div id="collectionHistory" class="collection-history-list"><p class="collection-history-empty">还没有采集任务。</p></div></section>
+              <section class="collection-guide"><span class="collection-guide-mark" aria-hidden="true">↗</span><h2>每个结果，都有出处。</h2><p>候选来自实际搜索结果。保存前会再次解析作品；不可用的链接会显示失败原因。</p><p>已有其他平台链接？切换到「链接下载」，继续使用原有下载功能。</p></section>
+            </aside>
+          </div>
+        </main>
+
+        <header class="masthead">
+          <div>
+            <div class="eyebrow">
+              <span>你的灵感，妥善收藏</span>
+              <i aria-hidden="true"></i>
+              <span id="platformKicker">DOUYIN / 01</span>
+            </div>
+            <h1 id="platformTitle">抖音素材采集</h1>
+            <p id="platformDescription">
+              视频与图文作品本地下载，优先保存官方 CDN 原始素材。
+            </p>
+          </div>
+          <button id="openFolderBtn" class="folder-button" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 6.5A2.5 2.5 0 0 1 5.5 4H10l2 2h6.5A2.5 2.5 0 0 1 21 8.5v8A2.5 2.5 0 0 1 18.5 19h-13A2.5 2.5 0 0 1 3 16.5v-10Zm11 4v2h2.6l-4.3 4.3 1.4 1.4 4.3-4.3V16h2v-5.5h-6Z" />
+            </svg>
+            <span id="openFolderButtonText">打开结果目录</span>
+          </button>
+        </header>
+
+        <main class="workspace-grid">
+          <div class="workspace-column primary-column">
+            <section class="tool-panel input-panel">
+              <div class="panel-heading">
+                <span class="step-number">01</span>
+                <div>
+                  <p class="panel-kicker">INPUT</p>
+                  <h2>粘贴分享内容</h2>
+                </div>
+                <span id="batchBadge" class="batch-badge hidden">支持多链接</span>
+              </div>
+
+              <div class="textarea-wrap">
+                <textarea
+                  id="shareText"
+                  spellcheck="false"
+                  aria-label="分享文本或链接"
+                  placeholder="粘贴分享文本或链接"
+                ></textarea>
+                <span class="shortcut-hint">Ctrl + Enter 解析</span>
+              </div>
+
+              <div class="input-actions">
+                <button id="pasteBtn" class="text-button" type="button">
+                  粘贴剪贴板
+                </button>
+                <button id="autoParseBtn" class="detect-button active" type="button">
+                  <span></span>
+                  自动识别开启
+                </button>
+                <button id="parseBtn" class="primary-button" type="button">
+                  <span id="parseButtonText">解析内容</span>
+                  <svg viewBox="0 0 20 20" aria-hidden="true">
+                    <path d="m7.5 4 6 6-6 6 1.5 1.5 7.5-7.5L9 2.5 7.5 4Z" />
+                  </svg>
+                </button>
+              </div>
+              <p id="parseMessage" class="message" aria-live="polite"></p>
+            </section>
+
+            <section class="tool-panel settings-panel">
+              <div class="panel-heading compact">
+                <span class="step-number">03</span>
+                <div>
+                  <p class="panel-kicker">EXPORT</p>
+                  <h2>保存设置</h2>
+                </div>
+              </div>
+
+              <label class="field-label" for="outputDir">统一素材目录</label>
+              <div class="path-row">
+                <input id="outputDir" type="text" autocomplete="off" />
+                <button
+                  id="selectFolderBtn"
+                  class="square-button"
+                  type="button"
+                  title="选择文件夹"
+                  aria-label="选择文件夹"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 6.5A2.5 2.5 0 0 1 5.5 4H10l2 2h6.5A2.5 2.5 0 0 1 21 8.5v8A2.5 2.5 0 0 1 18.5 19h-13A2.5 2.5 0 0 1 3 16.5v-10Zm2.5-.5a.5.5 0 0 0-.5.5V8h14a.5.5 0 0 0-.5-.5h-7.3L9.2 6H5.5ZM5 10v6.5a.5.5 0 0 0 .5.5h13a.5.5 0 0 0 .5-.5V10H5Z" />
+                  </svg>
+                </button>
+              </div>
+              <p id="folderStatus" class="folder-status" aria-live="polite"></p>
+
+              <div id="platformOptions" class="platform-options"></div>
+              <div id="channelsLoginHint" class="hidden login-note"><span class="login-symbol">元</span><div><strong>腾讯元宝 · 登录后解析</strong><p>未登录时会自动打开元宝登录页，完成登录后自动继续，登录状态长期保留在本机（不再随系统清理丢失）。首次登录约需一分钟，之后解析无需再登录。</p></div></div>
+              <details id="channelsCapture" class="hidden capture-panel">
+                <summary>备用方式：微信播放采集 <span>展开</span></summary>
+                <p>接口无法解析时，启动采集并在电脑微信中重新打开视频。出现资源后点击“选择”，再下载。</p>
+                <button id="captureStart" type="button" class="text-button">启动采集（15 分钟）</button>
+                <button id="captureStop" type="button" class="text-button" disabled>停止并恢复网络</button>
+                <p id="captureStatus" class="message" aria-live="polite"></p>
+                <div id="captureItems"></div>
+              </details>
+              <button id="downloadBtn" class="download-button" type="button" disabled>
+                <span id="downloadButtonText">下载全部素材</span>
+                <span class="download-arrow">↓</span>
+              </button>
+              <p class="legal-hint">
+                仅下载你有权保存的公开内容，并遵守对应平台规则与著作权要求。
+              </p>
+            </section>
+          </div>
+
+          <div class="workspace-column secondary-column">
+            <section class="tool-panel result-panel">
+              <div class="panel-heading">
+                <span class="step-number">02</span>
+                <div>
+                  <p class="panel-kicker">INSPECT</p>
+                  <h2>解析结果</h2>
+                </div>
+                <span id="resultStatus" class="result-status">等待解析</span>
+              </div>
+
+              <div id="emptyState" class="empty-state">
+                <div class="empty-glyph" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <strong>等待一条链接</strong>
+                <p>解析后会显示作者、内容类型、清晰度和可下载资源。</p>
+              </div>
+
+              <div id="workInfo" class="work-info hidden">
+                <div class="cover-wrap">
+                  <img id="coverImage" alt="内容封面" />
+                  <span id="coverFallback" class="cover-fallback">MD</span>
+                </div>
+                <div class="work-meta">
+                  <div class="badge-row">
+                    <span id="typeBadge" class="type-badge">-</span>
+                    <span id="countBadge" class="count-badge">0 个资源</span>
+                  </div>
+                  <h3 id="workTitle"></h3>
+                  <p id="workAuthor"></p>
+                  <p id="workId" class="mono"></p>
+                  <p id="qualityText" class="quality-text"></p>
+                </div>
+              </div>
+            </section>
+
+            <section class="tool-panel progress-panel">
+              <div class="panel-heading compact">
+                <span class="step-number">04</span>
+                <div>
+                  <p class="panel-kicker">QUEUE</p>
+                  <h2>下载任务</h2>
+                </div>
+                <strong id="progressPercent" class="progress-percent">0%</strong>
+              </div>
+              <div class="progress-track" aria-hidden="true">
+                <div id="progressBar" class="progress-bar"></div>
+              </div>
+              <div class="progress-meta">
+                <span id="progressCurrent">尚未开始</span>
+                <span id="progressCount">0 / 0</span>
+              </div>
+              <div class="task-log">
+                <ul id="fileList" class="file-list"></ul>
+                <ul id="errorList" class="error-list"></ul>
+                <p id="taskEmpty" class="task-empty">完成的文件会出现在这里。</p>
+              </div>
+            </section>
+          </div>
+        </main>
+
+        <section class="preview-section">
+          <div class="preview-header">
+            <div>
+              <p class="panel-kicker">MATERIAL BOARD</p>
+              <h2>资源预览</h2>
+            </div>
+            <p id="previewHint">解析后的图片、视频封面或文章素材会显示在这里。</p>
+          </div>
+          <div class="screening-room" id="screeningRoom">
+            <div class="screening-stage">
+              <video id="videoPlayer" controls playsinline preload="metadata" class="hidden" aria-label="视频播放器"></video>
+              <div id="playerEmpty" class="player-empty"><span class="play-emblem">▶</span><strong>让收藏动起来</strong><p>下载完成后点击播放，或打开电脑中的视频。</p></div>
+            </div>
+            <div class="screening-controls"><div><span class="panel-kicker">SCREENING ROOM</span><h3 id="playerTitle">视频放映室</h3><p id="playerStatus" aria-live="polite">支持 MP4、WebM 等浏览器可播放格式 · 文件仅在本机播放</p></div><button class="folder-button" id="chooseVideoBtn" type="button">＋ 打开本地视频</button><input id="localVideoInput" type="file" accept="video/*,.m4v,.mov" hidden /></div>
+          </div>
+          <div id="previewGrid" class="preview-grid">
+            <div class="preview-placeholder"><span>NO MATERIAL YET</span></div>
+          </div>
+        </section>
+
+        <footer class="app-footer">
+          <span>万象素材台 / LOCAL MATERIAL DESK</span>
+          <span>在本机整理，让灵感有迹可循。</span>
+        </footer>
+      </div>
+    </div>
+
+    <dialog id="folderPickerDialog" class="folder-picker" aria-labelledby="folderPickerTitle">
+      <div class="folder-picker-card">
+        <div class="folder-picker-header">
+          <div>
+            <p class="panel-kicker">LOCAL FOLDER</p>
+            <h2 id="folderPickerTitle">选择素材保存目录</h2>
+          </div>
+          <button
+            id="folderPickerClose"
+            class="dialog-close"
+            type="button"
+            aria-label="关闭文件夹选择器"
+          >
+            ×
+          </button>
+        </div>
+        <div class="folder-picker-path-row">
+          <button id="folderPickerUp" class="square-button" type="button" aria-label="返回上级目录">
+            ↑
+          </button>
+          <input
+            id="folderPickerPath"
+            type="text"
+            aria-label="当前文件夹"
+            readonly
+          />
+        </div>
+        <p class="folder-picker-tip">单击进入文件夹；点击下方按钮选择当前目录。</p>
+        <div id="folderPickerList" class="folder-picker-list" role="listbox"></div>
+        <p id="folderPickerStatus" class="folder-picker-status" aria-live="polite"></p>
+        <div class="folder-picker-actions">
+          <button id="folderPickerCancel" class="text-button" type="button">取消</button>
+          <button id="folderPickerChoose" class="primary-button" type="button">
+            <span>选择当前文件夹</span>
+          </button>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="/app.js"></script>
+    <script src="/collection.js"></script>
+  </body>
+</html>

@@ -1,0 +1,70 @@
+{
+  "action": "download",
+  "cancel_requested": false,
+  "candidates": [
+    {
+      "author": "爱玩的闷三（露营版）",
+      "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/31d4c9590b20b0c24be5a45d5c3bb6ca~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2108631600&x-signature=PYAC3D14APaSA%2B2TJFNxPm7qwyE%3D&from=327834062&s=PackSourceEnum_SEARCH&se=false&sc=cover&biz_tag=pcweb_cover&l=20261029192238AE77EBAC4AD5B90E0437",
+      "error": null,
+      "files": [],
+      "id": "7699847575483143275",
+      "snippet": "",
+      "source": "ego",
+      "status": "discovered",
+      "task_id": null,
+      "title": "沉浸式体验雨天露营过夜的苦 #露营的松弛感 #汽车露营#露营翻车#过夜露营#露营装备",
+      "url": "https://www.douyin.com/video/7699847575483143275",
+      "work_id": "7699847575483143275"
+    },
+    {
+      "author": "暴躁花花（露营小院改造中）",
+      "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/d6ef4f0214eff351a836b760eaab1357~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2108631600&x-signature=l8Pc9TAYcrtV5rv%2FCrtqY6qX7Vw%3D&from=327834062&s=PackSourceEnum_SEARCH&se=false&sc=cover&biz_tag=pcweb_cover&l=20261029192238AE77EBAC4AD5B90E0437",
+      "error": null,
+      "files": [],
+      "id": "7700911737710094186",
+      "snippet": "",
+      "source": "ego",
+      "status": "discovered",
+      "task_id": null,
+      "title": "来了姊妹还是帐篷里呆着舒服啊😄 #户外露营#露营小院#记录真实生活#露营vlog #美食",
+      "url": "https://www.douyin.com/video/7700911737710094186",
+      "work_id": "7700911737710094186"
+    },
+    {
+      "author": "闲弟闲不住（露营）",
+      "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/ca99034565b1ee3939118ecd6eeec026~tplv-dy-resize-origshort-autoq-75:330.jpeg?lk3s=138a59ce&x-expires=2108631600&x-signature=aGHElcTRpZ0Ip23O1pNKtCs8KZI%3D&from=327834062&s=PackSourceEnum_SEARCH&se=false&sc=cover&biz_tag=pcweb_cover&l=20261029192238AE77EBAC4AD5B90E0437",
+      "error": null,
+      "files": [
+        "F:\\Code2\\douyin-downloader\\downloads\\collection-mvp\\抖音\\露营入坑记录📝#户外露营 #露营避坑指南 #露营避坑 #露营 #露营佬的快乐_7691997214097573587.mp4"
+      ],
+      "id": "7691997214097573587",
+      "percent": 100,
+      "snippet": "",
+      "source": "ego",
+      "status": "done",
+      "task_id": "71d04e312b594174a3b8ccdadecd1679",
+      "title": "露营入坑记录📝#户外露营 #露营避坑指南 #露营避坑 #露营 #露营佬的快乐",
+      "url": "https://www.douyin.com/video/7691997214097573587",
+      "work_id": "7691997214097573587"
+    }
+  ],
+  "created_at": 1793272957.0448737,
+  "error": null,
+  "id": "cb71c6d7deef4a70837a8dd3afe829d5",
+  "message": "所选 1 个作品中，1 个下载完成，0 个未完成",
+  "output_dir": "F:\\Code2\\douyin-downloader\\downloads\\collection-mvp",
+  "plan": {
+    "input_type": "search",
+    "limit": 3,
+    "links": [],
+    "platform": "douyin",
+    "provider": "ego",
+    "query": "露营",
+    "warnings": []
+  },
+  "selected_ids": [
+    "7691997214097573587"
+  ],
+  "status": "completed",
+  "updated_at": 1793273086.1595109
+}

@@ -1,0 +1,32 @@
+{
+  "pid": 25296,
+  "base": "http://127.0.0.1:7868",
+  "platform_count": 6,
+  "capture_initially_stopped": true,
+  "capture_requires_consent": true,
+  "sha256": "b3e66d67cf9924e05ad06d0c03626f19877938a1f87d2791b61b2e487d1a2ba4",
+  "size": 159949326,
+  "real_wechat_video_verified": true,
+  "unit_tests": 40,
+  "channels": {
+    "source_url": "https://weixin.qq.com/sph/AlNzPy6Ecp",
+    "title": "总裁，在上海20平的“姐”景房别墅您喜欢吗？#小宁",
+    "capture_id": "9e6904dcf8482980e8fb",
+    "task_id": "d41b42dadfaa4820b8cb62a2ddde40d2",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "frames": 6938,
+    "duration_seconds": 231.26666666666668,
+    "file": "F:\\Code2\\douyin-downloader\\downloads\\channels-live-acceptance\\视频号\\总裁，在上海20平的“姐”景房别墅您喜欢吗？#小宁_bb18ba53.mp4",
+    "bytes": 440884488,
+    "sha256": "f49d84125b8600ee58644f5a544b242463e915e108feb4ff927158e0b93e4305",
+    "full_decode_passed": true
+  },
+  "cleanup": {
+    "proxy_restored": true,
+    "temporary_certificate_removed": true
+  },
+  "xiaohongshu": "EXE download and decode verified: 1920x1080, 50.8s",
+  "unverified_optional_path": "Yuanbao login mode has not been tested with an account; WeChat playback capture is the verified route."
+}

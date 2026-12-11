@@ -1,0 +1,17 @@
+[
+  {
+    "seed": "0",
+    "sha256": "e1662af3b7e59867c919ad19055fc8cecea2b154d37e1459b2f96d1da14cef1f",
+    "match": true
+  },
+  {
+    "seed": "123456789",
+    "sha256": "1f972db9d304b9c779a59f9830f1b03c98e247a4e1102d926996dd61b60d8e67",
+    "match": true
+  },
+  {
+    "seed": "18446744073709551615",
+    "sha256": "5afbffd76305e81467f97c6370fa07916e9b197611bf5c357a854eb92a6354a1",
+    "match": true
+  }
+]

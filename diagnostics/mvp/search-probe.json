@@ -1,0 +1,39 @@
+{
+  "title": "发现更多精彩视频 - 抖音搜索",
+  "url": "https://www.douyin.com/search/%E9%9C%B2%E8%90%A5?type=video",
+  "text": "精选\n推荐\nAI抖音\n关注\n朋友\n我的\n直播\n放映厅\n短剧\n小游戏\n下载抖音精选\n2026 © 抖音\n京ICP备16016397号-3\n京公网安备11010802050006号\n电子营业执照\n信息网络传播视听节目许可证 0126733\n广播电视节目制作经营许可证 （京）字第11313号\n增值电信业务经营许可证 京B2-20170846\n网络文化经营许可证 京网文〔2025〕0181-061号\n互联网宗教信息服务许可证 京（2025）0000017\n药品医疗器械网络信息服务备案 （京）网药械信息备字（2023）第00570号\n互联网新闻信息服务许可证 11220230001\n（京）人服证字〔2026〕第0600005023号\n网络谣言曝光台\n网上有害信息举报\n违法和不良信息举报 400-140-2108 feedback@douyin.com\n算法推荐专项举报 sfjubao@bytedance.com\n体育饭圈专项举报 tyfq@bytedance.com\n广告投放\n用户服务协议\n隐私政策\n账号找回\n联系我们\n加入我们\n友情链接\n站点地图\n下载抖音\n抖音电商\n搜索\n\n充值\n\n客户端\n\n壁纸\n\n通知\n\n消息\n\n投稿\n\n登录\n\n综合\n视频\n用户\n直播\n筛选\n登录后即可搜索更多精彩视频\n扫码登录\n如何扫码\n\n打开「抖音APP」点击左上角\n\n扫一扫\n\n验证码登录\n密码登录\n获取验证码\n登录\n登录即代表同意用户协议和隐私政策",
+  "html": "<html dark=\"true\" header-ui=\"h-56\"><head><link rel=\"dns-prefetch\" href=\"//fonts.bytedance.com\"><link rel=\"dns-prefetch\" href=\"//lf-douyin-pc-search.douyinstatic.com\"><link rel=\"dns-prefetch\" href=\"//lf-cdn-tos.bytescm.com\"><link rel=\"dns-prefetch\" href=\"//lf3-cdn-tos.bytescm.com\"><link rel=\"dns-prefetch\" href=\"//lf3-static.bytednsdoc.com\"><link rel=\"dns-prefetch\" href=\"//p3-pc.douyinpic.com\"><link rel=\"dns-prefetch\" href=\"//p3-sign.douyinpic.com\"><link rel=\"dns-prefetch\" href=\"//p3-pc-sign.douyinpic.com\"><link rel=\"dns-prefetch\" href=\"//p6-sign.douyinpic.com\"><link rel=\"dns-prefetch\" href=\"//p6-pc-sign.douyinpic.com\"><link rel=\"dns-prefetch\" href=\"//p9-pc-sign.douyinpic.com\"><link rel=\"dns-prefetch\" href=\"//p26-sign.douyinpic.com\"><link rel=\"dns-prefetch\" href=\"//p3-webcast-sign.douyinpic.com\"><link rel=\"dns-prefetch\" href=\"//v26-web.douyinvod.com\"><link rel=\"dns-prefetch\" href=\"//lf-c-flwb.bytetos.com\"><link rel=\"dns-prefetch\" href=\"//lf-zt.douyin.com\"><link rel=\"preload\" href=\"https://lf-douyin-pc-search.douyinstatic.com/obj/douyin-pc-search/ies/douyin/search/xgplayer-common.1617d7e9.css\" as=\"style\" nonce=\"\"><link rel=\"preload\" href=\"https://lf-douyin-pc-search.douyinstatic.com/obj/douyin-pc-search/ies/douyin/search/client-entry~0.98cc9ea8.css\" as=\"style\" nonce=\"\"><link rel=\"preload\" href=\"https://lf-douyin-pc-search.douyinstatic.com/obj/douyin-pc-search/ies/douyin/search/client-entry~1.00d9b7a0.css\" as=\"style\" nonce=\"\"><link rel=\"preload\" href=\"https://lf-douyin-pc-search.douyinstatic.com/obj/douyin-pc-search/ies/douyin/search/client-entry~2.c60abccd.css\" as=\"style\" nonce=\"\"><link rel=\"preload\" href=\"https://lf-douyin-pc-search.douyinstatic.com/obj/douyin-pc-search/ies/douyin/search/client-entry~3.3b2d4a49.css\" as=\"style\" nonce=\"\"><link rel=\"preload\" href=\"https://lf-douyin-pc-search.douyinstatic.com/obj/douyin-pc-search/ies/douyin/search/client-entry~4.b5932427.css\" as=\"style\" nonce=\"\"><link rel=\"preload\" href=\"https://lf-douyin-pc-search.douyinstatic.com/obj/douyin-pc-search/ies/douyin/search/client-entry~5.28277301.css\" as=\"style\" nonce=\"\"><link rel=\"preload\" href=\"https://lf-douyin-pc-search.douyinstatic.com/obj/douyin-pc-search/ies/douyin/search/client-entry~6.5757b3f1.css\" as=\"style\" nonce=\"\"><link rel=\"preload\" href=\"https://lf-douyin-pc-search.douyinstatic.com/obj/douyin-pc-search/ies/douyin/search/client-entry~7.80060042.css\" as=\"style\" nonce=\"\"><link rel=\"preload\" href=\"https://lf-douyin-pc-search.douyinstatic.com/obj/douyin-pc-search/ies/douy",
+  "anchors": [],
+  "scripts": [
+    {
+      "id": "uc-secure-tool-detect-sdk",
+      "size": 0
+    },
+    {
+      "id": "RENDER_DATA",
+      "size": 75841
+    },
+    {
+      "id": "a11y-configs",
+      "size": 58
+    }
+  ],
+  "responses": [
+    {
+      "path": "/search/%E9%9C%B2%E8%90%A5",
+      "status": 200
+    },
+    {
+      "path": "/aweme/v1/web/hot/search/list/",
+      "status": 200,
+      "keys": [
+        "banner_dark",
+        "banner_light",
+        "data",
+        "extra",
+        "log_pb",
+        "status_code"
+      ]
+    }
+  ]
+}
